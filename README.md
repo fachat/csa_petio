@@ -1,0 +1,29 @@
+
+# PET-IO
+
+Note: this is a part of a larger set of repositories, with [upet_family](https://github.com/fachat/upet_family) as the main repository.
+
+This is the IO board for a re-incarnation of the Commodore PET to be used together with the Ultra-CPU board, or other [CS/A CPU boards](https://www.6502.org/users/andre/csa/petio/index.html).
+
+It is build on a Eurocard board and has only parts that can still be obtained new in 2026. It uses the (still available) WDC65C22 and WDC65C21 as I/O chips, but also works with older versions of these chips.
+It uses the [CS/A bus interface](http://www.6502.org/users/andre/csa/index.html) to connect with the CPU board.
+
+![The board](images/newboard.jpg)
+
+## Features
+
+In addition to the PET I/O, this board has a feature where using an obscure, seldom (if at all?) used I/O line, some tape lines can be switched to an ATN in line and an ATNA out line.
+This way, the board can act as a disk drive, not just as a controller.
+
+Also, it has an option to use a Commodore 64 keyboard - if the software detects it.
+
+## Known Issues
+
+- The board only provides TTL-Level Tape I/O, not the real Voltage and power for a real tape drive. This is by design (and board size restrictions)
+- The older boards are only available in Eagle format. Newer ones are/will be in Kicad.
+
+## History
+
+### 1.2B - 2021/11
+
+Still using the (basically now unobtainium) MC3446 IEEE488 driver chips. 
