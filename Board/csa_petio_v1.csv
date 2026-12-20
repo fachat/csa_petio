@@ -1,6 +1,6 @@
 "Qty";"Value";"Device";"Package";"Parts";"Description";"MF";"MPN";"OC_FARNELL";"OC_NEWARK";
 "5";"";"JP1E";"JP1";"JP2, JP3, JP4, JP5, JP8";"JUMPER";"";"";"";"";
-"3";"";"JP2E";"JP2";"JP1, JP6, JP7";"JUMPER";"";"";"";"";
+"5";"";"JP2E";"JP2";"JP1, JP6, JP7, JP9, JP10";"JUMPER";"";"";"";"";
 "1";"10";"R-EU_0207/10";"0207/10";"R6";"RESISTOR, European symbol";"";"";"";"";
 "11";"100n";"C-EU025-025X050";"C025-025X050";"C2, C3, C4, C5, C6, C7, C8, C9, C10, C11, C13";"CAPACITOR, European symbol";"";"";"";"";
 "1";"10k";"RN08";"RN-9";"RN1";"RESISTOR NETWORK";"";"";"unknown";"unknown";

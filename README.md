@@ -24,6 +24,12 @@ Also, it has an option to use a Commodore 64 keyboard - if the software detects 
 
 ## History
 
+### 1.3B - 2024/02
+
+- Option to not mirror PIAs on their upper half of the 16 byte I/O window they usually have (i.e. only two mirrors, at $e8x0-$e8x7, leaving space for UARTs...)
+- Optional VCC on the userport Video Pin
+- Fix IEEE488 resistor values
+
 ### 1.3A - 2021/11
 
 Replaced the MC3446 with 74LS641 drivers which are still available
