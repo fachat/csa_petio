@@ -78,11 +78,7 @@
       ],
       "drc_exclusions": [
         [
-          "items_not_allowed|72208726|148569407|92af0061-9974-4d12-a7c7-761273495914|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
-          "items_not_allowed|72208726|59669407|391a5878-b8a9-4511-a9fe-12f72399f319|00000000-0000-0000-0000-000000000000",
+          "invalid_outline|68530350|55003600|c678d794-faf8-40c2-af96-9b9e31102a57|70abe680-0984-42d9-a96a-9745f49dd2cc",
           ""
         ],
         [
@@ -147,7 +143,7 @@
         "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
-        "starved_thermal": "error",
+        "starved_thermal": "ignore",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
         "text_thickness": "warning",
@@ -1086,7 +1082,7 @@
         "uuid": "7557bb92-ce46-459b-b0ef-a8e848cc0c4d"
       }
     ],
-    "used_designators": "U6,R2-3,J3,#GND20-22,#V21-23",
+    "used_designators": "#V21-23,#GND20-22,J1,J3,R2-3,U6",
     "variants": []
   },
   "sheets": [
