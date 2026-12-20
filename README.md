@@ -24,7 +24,10 @@ Also, it has an option to use a Commodore 64 keyboard - if the software detects 
 
 ## History
 
-### 1.3A - 
+### 1.3A - 2021/11
+
+Replaced the MC3446 with 74LS641 drivers which are still available
+
 ### 1.2B - 2021/11
 
 Still using the (basically now unobtainium) MC3446 IEEE488 driver chips. 
