@@ -20,9 +20,15 @@ Also, it has an option to use a Commodore 64 keyboard - if the software detects 
 ## Known Issues
 
 - The board only provides TTL-Level Tape I/O, not the real Voltage and power for a real tape drive. This is by design (and board size restrictions)
-- The older boards are only available in Eagle format. Newer ones are/will be in Kicad.
+- The older boards are only available in Eagle format. Newer ones (from 1.4 on) are/will be in Kicad.
+- The 1.4A is as of now untested (waiting for a new beeper footprint test)
 
 ## History
+
+### 1.4A - 2026/12
+
+- This board replaces the DB25 keyboard connector for the PET-B SK keyboards with the UltiPET keyboard connector based on an IDC cable, and adds I2C connection to it (from the bus).
+- Also allows resetting the bus/cpu from the keyboard connector, and sending interrupts to the bus from the keyboard
 
 ### 1.3B - 2024/02
 
